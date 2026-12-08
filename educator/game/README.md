@@ -67,8 +67,6 @@ If you're looking to write your own checkpoint txt:
 
 * Refer to the following [Sample Checkpoint](https://github.com/source-academy/frontend/wiki/Game-:-Sample-Checkpoint) or download this [sample txt](https://source-academy-assets.s3-ap-southeast-1.amazonaws.com/stories/1-settling-in.txt) for reference as you read the [txt guide](#txt-guide).
 
-* You may download the following [Source Academy Game Txt Syntax highlighter](https://github.com/source-academy/sa-game-syntax-highlighter) vs code extension to highlight your txt under the **Sa** language
-
 ## Authoring Workflow
 
 These are the steps in authoring a story:
