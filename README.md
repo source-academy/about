@@ -7,3 +7,5 @@ To get an idea of the environment and developer community, watch the videos of o
 -----------------
 
 Our mission is to *expose the beauty and fun in computational thinking, and make them universally accessible*.
+
+Documentation: <https://docs.sourceacademy.org>.
