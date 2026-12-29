@@ -1,24 +1,61 @@
 ---
-label: SICP JS
+label: Learners
 ---
 
-# Resources for learners who use SICP JS
+# Resources for learners
 
-The learners in the Source Academy community might find the following resources useful.
+This page is for people who learn to program with Source Academy, whether or not they take a course. Source Academy follows the textbook *Structure and Interpretation of Computer Programs* (SICP), and you can work in JavaScript, Python or Scheme:
 
-- [Interactive SICP JS](https://sourceacademy.org/sicpjs): online version of the textbook *Structure and Interpretation of Computer Programs, JavaScript Edition* 
-- [SICP JS in print](https://mitpress.mit.edu/books/structure-and-interpretation-computer-programs-1): print version of *Structure and Interpretation of Computer Programs, JavaScript Edition*, published by MIT Press
-- [SICP JS in PDF](https://sicp.sourceacademy.org/sicpjs.pdf): latest PDF, subject to a [CC NC-BY-SA license](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-- [Programs of SICP JS](https://sicp.sourceacademy.org/sicpjs.zip): all programs of the book, in a zip file
-- [Source](https://docs.sourceacademy.org): Source languages used in the book (sublanguages of JavaScript)
-- [SICP JS on github](https://github.com/source-academy/sicp): repository for typesetting our own copy and contributing
-- [Videos](https://www.youtube.com/@sourceacademy1027): Youtube channel on Source Academy and its tools
+| | [JavaScript](#javascript) | [Python](#python) | [Scheme](#scheme) |
+|---|---|---|---|
+| Textbook | SICP JS | SICP, Python edition | SICP, the original |
+| Read the book in Source Academy | yes | yes, chapters 1 to 4 | not yet |
+| Run programs in the [playground](https://sourceacademy.org/playground) | yes | yes | yes, experimental |
+| A language for each chapter, 1 to 4 | yes | yes | not yet |
 
-Currently, learners have the following options. If you take a course based on SICP JS, check with your instructor which option applies to the course:
+To start, open the [playground](https://sourceacademy.org/playground) and choose your language in the menu at the top right. If you take a course, check with your instructor which language to choose, and which of these options applies to you:
 
-- [Learn with SICP JS without Source Academy](../package/README.md) 
 - [Learn with Source Academy](../vanilla/README.md) (public site)
-- [Learn with Source Academy @ X](x/README.md) 
+- [Learn with Source Academy @ X](x/README.md)
+
+## JavaScript
+
+The languages JavaScript §1 to §4 (also called Source §1 to §4) are sublanguages of JavaScript, one for each of the chapters 1 to 4 of SICP JS.
+
+- [Interactive SICP JS](https://sourceacademy.org/sicpjs): online version of the textbook *Structure and Interpretation of Computer Programs, JavaScript Edition*
+- [SICP JS in print](https://mitpress.mit.edu/books/structure-and-interpretation-computer-programs-1): print version of the textbook, published by MIT Press
+- [SICP JS in PDF](https://sicp.sourceacademy.org/sicpjs.pdf): latest PDF, subject to a [CC BY-NC-SA license](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- [Programs of SICP JS](https://sicp.sourceacademy.org/sicpjs.zip): all programs of the book, in a zip file
+- [The JavaScript languages](https://docs.sourceacademy.org/javascript/): what each of them supports
+- [Learn with SICP JS without Source Academy](../package/README.md)
+
+## Python
+
+The playground offers Python §1 to §4, sublanguages of Python for the chapters 1 to 4 of the textbook, and §4 Typed, an extension of §4. It also offers full Python, run by CPython in your browser. Some of the choices of engine for the sublanguages are marked experimental.
+
+- [Interactive SICPy](https://sourceacademy.org/sicpy): online version of the Python edition of SICP, chapters 1 to 4
+- [SICPy in PDF](https://sicp.sourceacademy.org/sicpy.pdf): latest PDF
+- [Programs of SICPy](https://sicp.sourceacademy.org/sicpy.zip): all programs of the book, in a zip file
+- [The Python languages](https://docs.sourceacademy.org/python/): what each of them supports
+- Without Source Academy: the package [`sourceacademy-sicp`](https://pypi.org/project/sourceacademy-sicp/) (`pip install sourceacademy-sicp`) provides the functions that the book assumes. Put `from sicp import *` at the top of your program. Unlike the sublanguages in Source Academy, CPython limits the depth of recursion, so some programs of the book do not scale.
+
+## Scheme
+
+The playground offers one language, **Scheme**, implemented by [`scm-slang`](https://github.com/source-academy/scm-slang). It is experimental and covers a part of Scheme: for example, there are no macros, characters or named `let`. See [how it differs from standard Scheme](https://github.com/source-academy/scm-slang#readme).
+
+Not yet available in Source Academy: a language for each chapter of SICP, and an interactive version of the textbook.
+
+- [SICP in PDF](https://sicp.sourceacademy.org/sicp.pdf): the original Scheme edition
+- [Programs of SICP](https://sicp.sourceacademy.org/sicp.zip): all programs of the book, in a zip file
+- [Specification of the Scheme language for chapter 3](https://source-academy.github.io/scm-slang/scheme_3.pdf)
+- [Comparison edition of SICP and SICP JS](https://sicp.sourceacademy.org): Scheme and JavaScript side by side
+- [Comparison edition of SICP and SICPy](https://sicp.sourceacademy.org/split_py/): Scheme and Python side by side
+
+## For all languages
+
+- [SICP on GitHub](https://github.com/source-academy/sicp): the three editions of the book; contributions are welcome
+- [Documentation for learners](https://docs.sourceacademy.org/learner/): the REPL, keyboard shortcuts, versions and names
+- [Videos](https://www.youtube.com/@sourceacademy1027): YouTube channel on Source Academy and its tools
 
 # Resources for educators who use SICP JS
 
