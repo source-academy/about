@@ -9,9 +9,9 @@ This page is for people who learn to program with Source Academy, whether or not
 | | [JavaScript](#javascript) | [Python](#python) | [Scheme](#scheme) |
 |---|---|---|---|
 | Textbook | SICP JS | SICP, Python edition | SICP, the original |
-| Read the book in Source Academy | yes | yes, chapters 1 to 4 | not yet |
-| Run programs in the [playground](https://sourceacademy.org/playground) | yes | yes | yes, experimental |
-| A language for each chapter, 1 to 4 | yes | yes | not yet |
+| Read the book in Source Academy | yes | yes, chapters 1 to 4 | yes |
+| Run programs in the [playground](https://sourceacademy.org/playground) | yes | yes | yes |
+| A language for each chapter, 1 to 4 | yes | yes | yes |
 
 To start, open the [playground](https://sourceacademy.org/playground) and choose your language in the menu at the top right. If you take a course, check with your instructor which language to choose, and which of these options applies to you:
 
@@ -41,10 +41,9 @@ The playground offers Python §1 to §4, sublanguages of Python for the chapters
 
 ## Scheme
 
-The playground offers one language, **Scheme**, implemented by [`scm-slang`](https://github.com/source-academy/scm-slang). It is experimental and covers a part of Scheme: for example, there are no macros, characters or named `let`. See [how it differs from standard Scheme](https://github.com/source-academy/scm-slang#readme).
+The playground offers Scheme §1 to §4, sublanguages of Scheme for the chapters of SICP, with §4 also serving chapter 5. It also offers full Scheme, without the restrictions of the chapters. All of them are run by [`scm-slang`](https://github.com/source-academy/scm-slang), which is experimental and covers a part of Scheme: for example, there are no macros, characters or named `let`. See [how it differs from standard Scheme](https://github.com/source-academy/scm-slang#readme).
 
-Not yet available in Source Academy: a language for each chapter of SICP, and an interactive version of the textbook.
-
+- [Interactive SICP](https://sourceacademy.org/sicp): online version of the original Scheme edition of SICP
 - [SICP in PDF](https://sicp.sourceacademy.org/sicp.pdf): the original Scheme edition
 - [Programs of SICP](https://sicp.sourceacademy.org/sicp.zip): all programs of the book, in a zip file
 - [Specification of the Scheme language for chapter 3](https://source-academy.github.io/scm-slang/scheme_3.pdf)
