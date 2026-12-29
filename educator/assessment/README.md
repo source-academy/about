@@ -134,9 +134,9 @@ Text to be shown to the student, representing a recommended reading from the tex
 
 ## WEBSUMMARY
 
-Represents a summary of the assessment to be shown in the list of assessments. Relevant only for the cadet website. Optional.
+Represents a summary of the assessment to be shown in the list of assessments. Relevant only for the Source Academy website. Optional.
 
-WEBSUMMARY is a new element defined for the cadet website. It is currently optional in order to minimise the amount of work required to migrate to this new API specification, but it is highly recommended that every [TASK](#task) have a WEBSUMMARY.
+WEBSUMMARY is optional, but it is highly recommended that every [TASK](#task) have a WEBSUMMARY.
 
 ### Value
 
@@ -161,7 +161,7 @@ Text to be shown to the student. The TEXT element may render differently based o
 - As a child of [TASK](#task), the first TEXT element is taken to be the assessment briefing. This provides a general overview of the assessment.
 - As a child of [PROBLEM](#problem), the first TEXT element is taken to be the task description for "programming" questions, otherwise the MCQ question for "mcq" questions.
 - As a child of [CHOICE](#choice), the first TEXT element is taken to be the content of said choice in the PROBLEM.
-  Other TASK elements may be rendered in the assessment pdf, but are otherwise ignored by cadet.
+  Other TASK elements may be rendered in the assessment pdf, but are otherwise ignored by Source Academy.
 
 Note that XML preserves whitespaces, so the indentations of the string in this value property will be exactly what is passed to the markdown parser; i.e. the text you write here should start with an absolute indentation level of 0. In addition, you must escape predefined XML entities quot ("), amp (&), apos ('), lt (<), and gt (>).
 
@@ -482,7 +482,7 @@ show(flipvert(sail_bb));
 
 ## PROGRAMMINGLANGUAGE
 
-Represents interpreter settings for the source interpreter of cadet.
+Represents interpreter settings for the source interpreter of Source Academy.
 
 **Required** for each [TASK](#task), optional for each [PROBLEM](#problem).
 
@@ -490,7 +490,7 @@ For a given PROBLEM, the following checks are performed to determine what interp
 
 If the PROBLEM has a child PROGRAMMINGLANGUAGE, use that
 Otherwise, use the PROGRAMMINGLANGUAGE which is a child of the TASK
-The missionType attribute was previously used by source-academy2, but is unused by cadet.
+The missionType attribute is unused by Source Academy.
 
 ### Attributes
 
@@ -822,7 +822,7 @@ Make sure that everything for your programs to work is on the left hand side
 and **not** in the REPL on the right! This is because only that program is
 used to assess your solution.
 
-This TEXT will not be shown in cadet, but may be useful in the generated pdf.
+This TEXT will not be shown in Source Academy, but may be useful in the generated pdf.
     </TEXT>
 
     <PROGRAMMINGLANGUAGE interpreter="1">

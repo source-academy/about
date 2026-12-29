@@ -4,6 +4,8 @@ The backend can be deployed on any Linux server. (It is, in theory, possible to
 deploy it on Windows and macOS as well, as Elixir runs on those platforms, but
 we do not test that the backend works those platforms.)
 
+The names `cadet`, `Cadet.*` and `cadet.exs` that you will meet here are the historical name of the backend's code ([versions and names](https://docs.sourceacademy.org/learner/versions-and-names)).
+
 ## Deployment methods
 
 - Local development: see the [backend README](https://github.com/source-academy/backend#developer-setup)
