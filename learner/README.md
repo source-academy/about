@@ -1,4 +1,6 @@
 ---
+permalink: /learner/
+redirect_from: /learner/README.html
 label: Learners
 ---
 

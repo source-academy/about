@@ -1,4 +1,6 @@
 ---
+permalink: /accolade/
+redirect_from: /accolade/README.html
 label: Praise
 ---
 
