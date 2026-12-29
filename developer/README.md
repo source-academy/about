@@ -1,4 +1,6 @@
 ---
+permalink: /developer/
+redirect_from: /developer/README.html
 label: Developers
 ---
 

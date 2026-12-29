@@ -1,4 +1,6 @@
 ---
+permalink: /educator/
+redirect_from: /educator/README.html
 label: Educators
 ---
 

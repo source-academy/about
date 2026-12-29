@@ -1,4 +1,6 @@
 ---
+permalink: /research/publications/
+redirect_from: /research/publications/README.html
 title: Publications
 ---
 
