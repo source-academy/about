@@ -136,7 +136,7 @@ Text to be shown to the student, representing a recommended reading from the tex
 
 Represents a summary of the assessment to be shown in the list of assessments. Relevant only for the Source Academy website. Optional.
 
-WEBSUMMARY is a new element defined for the Source Academy website. It is currently optional in order to minimise the amount of work required to migrate to this new API specification, but it is highly recommended that every [TASK](#task) have a WEBSUMMARY.
+WEBSUMMARY is optional, but it is highly recommended that every [TASK](#task) have a WEBSUMMARY.
 
 ### Value
 
@@ -490,7 +490,7 @@ For a given PROBLEM, the following checks are performed to determine what interp
 
 If the PROBLEM has a child PROGRAMMINGLANGUAGE, use that
 Otherwise, use the PROGRAMMINGLANGUAGE which is a child of the TASK
-The missionType attribute was previously used by source-academy2, but is unused by Source Academy.
+The missionType attribute is unused by Source Academy.
 
 ### Attributes
 
