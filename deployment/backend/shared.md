@@ -11,7 +11,7 @@ too-new a glibc. (Of course, you can just do this on the server you will be runn
 
    After installing Elixir, set up the dependency manager: `mix local.hex --force && mix local.rebar --force`
 
-2. Clone the cadet repository: `git clone https://github.com/source-academy/backend.git`
+2. Clone the backend repository: `git clone https://github.com/source-academy/backend.git`
 
 3. Enter the directory and install dependencies: `MIX_ENV=prod mix deps.get`
 

@@ -59,7 +59,7 @@ database if you are using Google as an authentication service.
    REACT_APP_OAUTH2_PROVIDER1_ENDPOINT=https://accounts.google.com/o/oauth2/v2/auth?response_type=code&client_id=CLIENT_ID_HERE&scope=openid%20email
    ```
 
-   In your backend configuration (`cadet.exs`), add the following to the `identity_providers` map:
+   In your backend configuration (`cadet.exs`; `cadet` is the historical name of the backend's code), add the following to the `identity_providers` map:
 
    ```elixir
    "google" =>
