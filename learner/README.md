@@ -4,7 +4,7 @@ label: Learners
 
 # Resources for learners
 
-This page is for people who learn to program with Source Academy, whether or not they take a course. Source Academy was originally developed for courses that use SICP JS. Today its textbooks are editions of *Structure and Interpretation of Computer Programs* (SICP), and you can work in JavaScript, Python or Scheme:
+This page is for people who learn to program with Source Academy, whether or not they take a course. Source Academy was originally developed for courses that use SICP JS. Today its textbooks are editions of *Structure and Interpretation of Computer Programs* (SICP), and you can work in JavaScript, Python or Scheme, or you can add your own programming language and pedagogical material:
 
 | | [JavaScript](#javascript) | [Python](#python) | [Scheme](#scheme) |
 |---|---|---|---|
