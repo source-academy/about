@@ -32,6 +32,10 @@ All four at SPLASH-E 2021, the ACM SIGPLAN International Symposium on SPLASH-E, 
 - Martin Henz, Thomas Tan, Zachary Chua, Peter Jung, Yee-Jian Tan, Xinyi Zhang, Jingjing Zhao. _A Stepper for a Functional JavaScript Sublanguage_. pp. 71–81. [DOI](https://doi.org/10.1145/3484272.3484968).
 - Martin Henz, Shang-Hui Koh, Samyukta Sounderraman. _Teachable Moments in Functional Audio Processing_. pp. 65–70. [DOI](https://doi.org/10.1145/3484272.3484967).
 
+## Preprints
+
+- Kyriel Abad, Martin Henz. _Beyond SICP: Design and Implementation of a Notional Machine for Scheme_. arXiv 2412.01545, December 2024. [arXiv](https://arxiv.org/abs/2412.01545).
+
 ## Keynote
 
 - Martin Henz, Tobias Wrigstad. _SICP JS: Ketchup on Caviar?_ Keynote at the 2020 Scheme and Functional Programming Workshop, part of ICFP 2020, August 2020. [Proceedings](https://arxiv.org/pdf/2101.06759.pdf), [video](https://www.youtube.com/watch?v=8wsdHvnbcmY).
@@ -48,7 +52,7 @@ All four at SPLASH-E 2021, the ACM SIGPLAN International Symposium on SPLASH-E, 
 
 The specifications of the languages, and the technical reports on their tools, are published with the language documentation, where they are kept up to date:
 
-- [JavaScript (Source §1 to §4)](https://docs.sourceacademy.org/javascript/): the specifications of §1 to §4 and of their variants (typed, WebAssembly, explicit-control), and the reports on infinite-loop detection, the stepper and type inference.
+- [JavaScript (§1 to §4)](https://docs.sourceacademy.org/javascript/): the specifications of §1 to §4 and of their variants (typed, WebAssembly, explicit-control), and the reports on infinite-loop detection, the stepper and type inference.
 - [Python (§1 to §4)](https://docs.sourceacademy.org/python/): the specifications of §1 to §4, and the reports on the steppers.
 
 ## How to cite
@@ -58,7 +62,7 @@ Cite the publication that matches what you used:
 | You used                               | Cite                                                                                       |
 | -------------------------------------- | ------------------------------------------------------------------------------------------ |
 | the Source Academy platform            | _Source Academy: A Web-based Environment for Learning Programming with SICP_ (SIGCSE 2023) |
-| the Source languages (Source §1 to §4) | _Shrinking JavaScript for CS1_ (SPLASH-E 2021)                                             |
+| the languages JavaScript §1 to §4 | _Shrinking JavaScript for CS1_ (SPLASH-E 2021)                                             |
 | the stepper                            | _A Stepper for a Functional JavaScript Sublanguage_ (SPLASH-E 2021)                        |
 | the textbook                           | _Structure and Interpretation of Computer Programs, JavaScript Edition_                    |
 | Pie and proof education                | _More Pie for the Little Typer_ (SPLASH-E 2026)                                            |
