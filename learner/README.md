@@ -56,6 +56,7 @@ The playground offers Scheme §1 to §4, sublanguages of Scheme for the chapters
 
 - [SICP on GitHub](https://github.com/source-academy/sicp): the three editions of the book; contributions are welcome
 - [Documentation for learners](https://docs.sourceacademy.org/learner/): the REPL, keyboard shortcuts, versions and names
+- [Modules](https://source-academy.github.io/modules/documentation/): the libraries that programs can import, such as runes, curves and sounds
 - [Videos](https://www.youtube.com/@sourceacademy1027): YouTube channel on Source Academy and its tools
 
 # Resources for educators who use SICP JS
