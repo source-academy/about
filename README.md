@@ -9,3 +9,5 @@ To get an idea of the environment and developer community, watch the videos of o
 Our mission is to *expose the beauty and fun in computational thinking, and make them universally accessible*.
 
 Documentation: <https://docs.sourceacademy.org>.
+
+The site is published with GitHub Pages at <https://about.sourceacademy.org>: a change pushed to `main` is deployed automatically.
